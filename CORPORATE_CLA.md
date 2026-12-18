@@ -1,6 +1,6 @@
 # McNeel Corporate Contributor License Agreement
 
-**Version 1.0 — effective December 18, 2026**
+**Version 1.0‚ Effective December 18, 2026**
 
 This agreement lets an organization authorize its employees and contractors to contribute to open source projects run by Robert McNeel & Associates, a Washington corporation, and its affiliates ("McNeel"). The organization grants McNeel licenses to the Contributions made on its behalf, and keeps ownership of them. Each Authorized Contributor must also accept the [McNeel Individual Contributor License Agreement](CLA.md). Questions go to developer@mcneel.com.
 
@@ -14,7 +14,7 @@ To sign, complete this agreement and email a signed copy to developer@mcneel.com
 
 **"Contribution"** means any material that an Authorized Contributor Submits to McNeel for a Project on the Corporation's behalf, now or in the past, in any form. This includes source code, object code, documentation, designs, images, machine-learning models and weights, training and evaluation datasets, prompts, evaluation and benchmark files, test data, and suggestions or feedback.
 
-**"Project"**, **"Submit"**, **"McNeel Products"** and **"AI Tool"** have the meanings given in the McNeel Individual Contributor License Agreement, version 2.0.
+**"Project"**, **"Submit"** and **"McNeel Products"** have the meanings given in the McNeel Individual Contributor License Agreement, version 2.0.
 
 ## 2. Copyright License
 
@@ -42,10 +42,8 @@ The Corporation represents that:
 
 1. It is legally entitled to grant the licenses in this Agreement, and the person signing below is authorized to bind it.
 2. Each Authorized Contributor is authorized to Submit Contributions on the Corporation's behalf.
-3. Except as disclosed under section 8 of the Individual Contributor License Agreement, each Contribution is an original creation of its Authorized Contributor or was generated with AI Tools used in accordance with their terms, and those terms allow the Contribution to be Submitted and licensed under this Agreement.
-4. The Contributions do not include material licensed under terms that would require McNeel to license, disclose or distribute the source code of any McNeel Product, or that restrict commercial use, unless McNeel has approved such material in writing in advance.
-5. The Contributions do not contain personal data, unless the Corporation had a lawful basis to collect it and to share it with McNeel for the Project and has told McNeel about it in writing. They also contain no confidential information of any third party, including models, drawings or files belonging to the Corporation's clients, unless the Corporation has the right to share them.
-6. Neither the Corporation nor any Authorized Contributor is on any U.S. or other applicable sanctions or restricted-party list, and the Contributions do not violate any applicable export control or sanctions law.
+3. Except as identified under section 8 of the Individual Contributor License Agreement, each Contribution is an original creation of its Authorized Contributor, or the Corporation otherwise has the right to Submit it under this Agreement.
+4. It will require its Authorized Contributors to follow the [McNeel Contribution Policy](CONTRIBUTION_POLICY.md) in effect when they Submit each Contribution, including its rules on AI-generated content, third-party material, data and export control. Disclosures they make under that policy form part of this Agreement for that Contribution.
 
 ## 8. Notice of Changes
 
@@ -77,7 +75,7 @@ This Agreement applies to all Contributions Submitted on the Corporation's behal
 
 ## 15. Entire Agreement
 
-This Agreement, together with the Individual Contributor License Agreements of the Authorized Contributors, is the entire agreement between the Corporation and McNeel about its Contributions to the Projects.
+This Agreement, together with the Individual Contributor License Agreements of the Authorized Contributors and the McNeel Contribution Policy, is the entire agreement between the Corporation and McNeel about its Contributions to the Projects.
 
 ## Signed for the Corporation
 
@@ -98,7 +96,7 @@ This Agreement, together with the Individual Contributor License Agreements of t
 | Email | |
 | Phone | |
 
-## Schedule A — Authorized Contributors
+## Schedule A ‚Äî Authorized Contributors
 
 | Full name | GitHub username | Email | Date added | Date removed |
 | --- | --- | --- | --- | --- |
