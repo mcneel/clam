@@ -1,5 +1,7 @@
 # McNeel Individual Contributor License Agreement
 
+**Version 1.0 — effective December 18, 2026**
+
 Thank you for your interest in contributing to open source projects run by Robert McNeel & Associates, a Washington corporation, and its affiliates ("McNeel"). This agreement documents the rights you grant to McNeel in your Contributions. You keep ownership of your Contributions; you grant McNeel licenses to use them. Please read it carefully. Questions go to developer@mcneel.com.
 
 If you are contributing on behalf of an employer or other organization, that organization must also sign the [McNeel Corporate Contributor License Agreement](CORPORATE_CLA.md).
