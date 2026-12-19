@@ -96,7 +96,7 @@ This Agreement, together with the Individual Contributor License Agreements of t
 | Email | |
 | Phone | |
 
-## Schedule A ‚Äî Authorized Contributors
+## Schedule A‚ Authorized Contributors
 
 | Full name | GitHub username | Email | Date added | Date removed |
 | --- | --- | --- | --- | --- |
