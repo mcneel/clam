@@ -76,7 +76,7 @@ This Agreement is governed by the laws of the State of Washington, USA, without 
 
 ## 15. Versions and Acceptance
 
-You accept this Agreement electronically, by the method McNeel provides, such as the contributor license bot on a pull request. Your electronic acceptance has the same effect as a handwritten signature. This Agreement applies to all Contributions You Submit, past and future, until You notify McNeel in writing that it will no longer apply to future Contributions. McNeel may publish new versions of this Agreement; a new version applies to Your future Contributions only once You accept it. [Contributions to RhinoAI require acceptance of version 2.0 or later.]
+You accept this Agreement electronically, by the method McNeel provides, such as the contributor license bot on a pull request. Your electronic acceptance has the same effect as a handwritten signature. This Agreement applies to all Contributions You Submit, past and future, until You notify McNeel in writing that it will no longer apply to future Contributions. McNeel may publish new versions of this Agreement; a new version applies to Your future Contributions only once You accept it.
 
 ## 16. Entire Agreement
 
